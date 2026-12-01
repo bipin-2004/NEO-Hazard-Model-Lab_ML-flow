@@ -48,7 +48,6 @@ stages:
       - selection
       - measurement
     outs:
-      - models
       - reports/model_selection.json
       - reports/model_comparison.csv
       - reports/model_comparison.md

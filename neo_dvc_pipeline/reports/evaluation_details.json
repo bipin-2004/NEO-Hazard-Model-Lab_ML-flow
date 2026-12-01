@@ -22,8 +22,8 @@
     "selection_comparison": {
         "LogisticRegression": {
             "model_size_mb": 0.6234369277954102,
-            "training_time_seconds": 0.3178768999996464,
-            "prediction_time_ms": 1.5064059999986057,
+            "training_time_seconds": 0.314291200000298,
+            "prediction_time_ms": 1.4363580000645015,
             "training_f1_pct": 45.674547983310156,
             "validation_f1_pct": 45.66691209659883,
             "f1_gap_pct": 0.007635886711327089,
@@ -35,8 +35,8 @@
         },
         "DecisionTree": {
             "model_size_mb": 0.6425313949584961,
-            "training_time_seconds": 2.460258899999644,
-            "prediction_time_ms": 1.1414220000006026,
+            "training_time_seconds": 0.6730576000009023,
+            "prediction_time_ms": 1.4361579999967944,
             "training_f1_pct": 47.71377262052769,
             "validation_f1_pct": 47.718881675727715,
             "f1_gap_pct": -0.005109055200023249,
@@ -48,8 +48,8 @@
         },
         "RandomForest": {
             "model_size_mb": 14.608976364135742,
-            "training_time_seconds": 28.240179400000216,
-            "prediction_time_ms": 90.96865200000138,
+            "training_time_seconds": 12.194465299999138,
+            "prediction_time_ms": 26.486106000011205,
             "training_f1_pct": 49.9654482633206,
             "validation_f1_pct": 48.841027664607765,
             "f1_gap_pct": 1.1244205987128382,
@@ -61,8 +61,8 @@
         },
         "KNN": {
             "model_size_mb": 13.509639739990234,
-            "training_time_seconds": 0.3049938000003749,
-            "prediction_time_ms": 16.397522000006575,
+            "training_time_seconds": 0.1935020999990229,
+            "prediction_time_ms": 19.323309999963385,
             "training_f1_pct": 53.63573139633723,
             "validation_f1_pct": 46.718470217622716,
             "f1_gap_pct": 6.9172611787145115,
@@ -74,8 +74,8 @@
         },
         "LinearSVM": {
             "model_size_mb": 0.6233148574829102,
-            "training_time_seconds": 0.2094678999997086,
-            "prediction_time_ms": 1.694102000001294,
+            "training_time_seconds": 0.24606700000003912,
+            "prediction_time_ms": 1.8761480000102893,
             "training_f1_pct": 45.321125622727884,
             "validation_f1_pct": 45.203982403938504,
             "f1_gap_pct": 0.11714321878937994,
@@ -87,8 +87,8 @@
         },
         "GradientBoosting": {
             "model_size_mb": 1.0051727294921875,
-            "training_time_seconds": 41.48588010000003,
-            "prediction_time_ms": 1.4629220000006171,
+            "training_time_seconds": 41.54533470000024,
+            "prediction_time_ms": 1.4159140000265324,
             "training_f1_pct": 48.55324684456633,
             "validation_f1_pct": 48.24651302945031,
             "f1_gap_pct": 0.3067338151160186,

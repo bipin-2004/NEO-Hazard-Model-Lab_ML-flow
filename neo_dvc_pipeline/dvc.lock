@@ -5,12 +5,12 @@ stages:
     deps:
     - path: data/raw/neo.csv
       hash: md5
-      md5: 2a41bb2f2b9511213c022864ddf2b29a
-      size: 9481964
+      md5: 76f5b3d066d38e21e3c06839b46dea96
+      size: 9572801
     - path: src/data_ingestion.py
       hash: md5
-      md5: 14aecc281e01831c872f4c7b7e3343da
-      size: 2486
+      md5: c11161b34fdaa60d35d88b98573b4027
+      size: 2558
     outs:
     - path: data/ingested/neo.csv
       hash: md5
@@ -25,8 +25,8 @@ stages:
       size: 6268089
     - path: src/data_preprocessing.py
       hash: md5
-      md5: 9e10a390a3c820459877596542603940
-      size: 1581
+      md5: 1bcc590284c7fea5212a5c96c2b1fa67
+      size: 1635
     params:
       params.yaml:
         random_state: 42
@@ -53,8 +53,8 @@ stages:
       size: 5014026
     - path: src/feature_engineering.py
       hash: md5
-      md5: 110689668eb75a329727b34b2cfc2859
-      size: 1893
+      md5: 57214ff75b996546a7be2ead4aa99dad
+      size: 1949
     outs:
     - path: data/processed/X_test.csv
       hash: md5
@@ -85,8 +85,8 @@ stages:
       size: 218000
     - path: src/model_building.py
       hash: md5
-      md5: 620c86385fcfb245310b5d1983be9951
-      size: 23524
+      md5: 9eef0a6140180a7c340d9cc0c4742d90
+      size: 24115
     params:
       params.yaml:
         cv_folds: 3
@@ -111,23 +111,18 @@ stages:
         smote_k_neighbors: 3
         use_smote: true
     outs:
-    - path: models
-      hash: md5
-      md5: 040b32526b3b3e87d61f6ded552c4e22.dir
-      size: 33573563
-      nfiles: 7
     - path: reports/model_comparison.csv
       hash: md5
-      md5: 30a017b2ebdcea0b5b7815660a44037a
-      size: 674
+      md5: 4fe6e3a7033180c2ece4f8194a6965cb
+      size: 675
     - path: reports/model_comparison.md
       hash: md5
-      md5: c94990e9431cb8d34391b77439079b6d
-      size: 957
+      md5: 73db83ad006f7ea6f7db18a237f925bf
+      size: 958
     - path: reports/model_selection.json
       hash: md5
-      md5: 281672f2839ae313b5fe20f3eacf735c
-      size: 6544
+      md5: 518560f97ea2bc579e4fff51b57087f8
+      size: 6543
   model_evaluation:
     cmd: python src/model_evaluation.py
     deps:
@@ -146,21 +141,21 @@ stages:
       nfiles: 7
     - path: reports/model_selection.json
       hash: md5
-      md5: 281672f2839ae313b5fe20f3eacf735c
-      size: 6544
+      md5: 518560f97ea2bc579e4fff51b57087f8
+      size: 6543
     - path: src/model_evaluation.py
       hash: md5
-      md5: f9b1541436d745c1771f2efa89c4dc38
-      size: 8443
+      md5: 20b434e5c4c857420abd60987761e5b3
+      size: 8653
     params:
       params.yaml:
         experiment_name: NEO_Hazard_DVC_Pipeline
     outs:
     - path: reports/evaluation_details.json
       hash: md5
-      md5: 97369315f252e782ff4b741555bcc5f9
-      size: 7331
+      md5: dd6c7d4399f1a2c983f8740492e13b62
+      size: 7334
     - path: reports/metrics.json
       hash: md5
-      md5: a8139c72563117f1f0dc594e7068a8af
+      md5: a76f7942618908399667df6e75e7cc84
       size: 889

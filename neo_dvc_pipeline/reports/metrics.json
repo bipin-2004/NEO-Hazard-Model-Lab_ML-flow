@@ -13,8 +13,8 @@
     "champion_validation_accuracy_pct": 80.50499590232009,
     "champion_accuracy_gap_pct": -0.6431680119219436,
     "champion_model_size_mb": 1.0051727294921875,
-    "champion_training_time_seconds": 41.48588010000003,
-    "champion_prediction_time_ms": 1.4629220000006171,
+    "champion_training_time_seconds": 41.54533470000024,
+    "champion_prediction_time_ms": 1.4159140000265324,
     "test_vs_validation_f1_gap_pct": -0.3983203979918102,
     "test_vs_validation_accuracy_gap_pct": 0.5314188903196424
 }

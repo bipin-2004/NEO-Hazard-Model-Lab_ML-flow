@@ -1,0 +1,164 @@
+{
+    "LogisticRegression": {
+        "best_params": {
+            "scaler_type": "standard",
+            "C": 8.123245085588687
+        },
+        "model_size_mb": 0.6234369277954102,
+        "training_time_seconds": 0.314291200000298,
+        "prediction_time_ms": 1.4363580000645015,
+        "training_f1_pct": 45.674547983310156,
+        "validation_f1_pct": 45.66691209659883,
+        "f1_gap_pct": 0.007635886711327089,
+        "training_accuracy_pct": 78.49799760538376,
+        "validation_accuracy_pct": 78.50999514230709,
+        "accuracy_gap_pct": -0.011997536923331609,
+        "search_time_seconds": 3.6966474056243896,
+        "model_path": "models/LogisticRegression.pkl",
+        "eligible": true,
+        "status": "eligible_but_below_score_tolerance"
+    },
+    "DecisionTree": {
+        "best_params": {
+            "scaler_type": "minmax",
+            "criterion": "entropy",
+            "max_depth": 8,
+            "min_samples_split": 5,
+            "min_samples_leaf": 2
+        },
+        "model_size_mb": 0.6425313949584961,
+        "training_time_seconds": 0.6730576000009023,
+        "prediction_time_ms": 1.4361579999967944,
+        "training_f1_pct": 47.71377262052769,
+        "validation_f1_pct": 47.718881675727715,
+        "f1_gap_pct": -0.005109055200023249,
+        "training_accuracy_pct": 79.16408626123336,
+        "validation_accuracy_pct": 79.35498964625725,
+        "accuracy_gap_pct": -0.19090338502388704,
+        "search_time_seconds": 7.453878402709961,
+        "model_path": "models/DecisionTree.pkl",
+        "eligible": true,
+        "status": "eligible_but_below_score_tolerance"
+    },
+    "RandomForest": {
+        "best_params": {
+            "scaler_type": "minmax",
+            "n_estimators": 120,
+            "max_depth": 15,
+            "min_samples_leaf": 5,
+            "max_features": "sqrt"
+        },
+        "model_size_mb": 14.608976364135742,
+        "training_time_seconds": 12.194465299999138,
+        "prediction_time_ms": 26.486106000011205,
+        "training_f1_pct": 49.9654482633206,
+        "validation_f1_pct": 48.841027664607765,
+        "f1_gap_pct": 1.1244205987128382,
+        "training_accuracy_pct": 81.06739330883669,
+        "validation_accuracy_pct": 81.61501240869549,
+        "accuracy_gap_pct": -0.5476190998588066,
+        "search_time_seconds": 71.94761347770691,
+        "model_path": "models/RandomForest.pkl",
+        "eligible": true,
+        "selection_cost": 0.7,
+        "status": "finalist_runner_up",
+        "finalist_rank": 2
+    },
+    "KNN": {
+        "best_params": {
+            "scaler_type": "standard",
+            "n_neighbors": 15,
+            "weights": "uniform"
+        },
+        "model_size_mb": 13.509639739990234,
+        "training_time_seconds": 0.1935020999990229,
+        "prediction_time_ms": 19.323309999963385,
+        "training_f1_pct": 53.63573139633723,
+        "validation_f1_pct": 46.718470217622716,
+        "f1_gap_pct": 6.9172611787145115,
+        "training_accuracy_pct": 83.48540522686925,
+        "validation_accuracy_pct": 80.60500140309516,
+        "accuracy_gap_pct": 2.8804038237740883,
+        "search_time_seconds": 8.44273853302002,
+        "model_path": "models/KNN.pkl",
+        "eligible": false,
+        "status": "rejected_f1_gap_>=5.0%"
+    },
+    "LinearSVM": {
+        "best_params": {
+            "scaler_type": "standard",
+            "C": 8.123245085588687
+        },
+        "model_size_mb": 0.6233148574829102,
+        "training_time_seconds": 0.24606700000003912,
+        "prediction_time_ms": 1.8761480000102893,
+        "training_f1_pct": 45.321125622727884,
+        "validation_f1_pct": 45.203982403938504,
+        "f1_gap_pct": 0.11714321878937994,
+        "training_accuracy_pct": 77.64474354210533,
+        "validation_accuracy_pct": 77.61999613790688,
+        "accuracy_gap_pct": 0.02474740419845034,
+        "search_time_seconds": 3.444669723510742,
+        "model_path": "models/LinearSVM.pkl",
+        "eligible": true,
+        "status": "eligible_but_below_score_tolerance"
+    },
+    "GradientBoosting": {
+        "best_params": {
+            "scaler_type": "standard",
+            "n_estimators": 160,
+            "learning_rate": 0.0798261175712336,
+            "max_depth": 4
+        },
+        "model_size_mb": 1.0051727294921875,
+        "training_time_seconds": 41.54533470000024,
+        "prediction_time_ms": 1.4159140000265324,
+        "training_f1_pct": 48.55324684456633,
+        "validation_f1_pct": 48.24651302945031,
+        "f1_gap_pct": 0.3067338151160186,
+        "training_accuracy_pct": 79.86182789039815,
+        "validation_accuracy_pct": 80.50499590232009,
+        "accuracy_gap_pct": -0.6431680119219436,
+        "search_time_seconds": 214.48934412002563,
+        "model_path": "models/GradientBoosting.pkl",
+        "eligible": true,
+        "selection_cost": 0.3,
+        "status": "champion",
+        "finalist_rank": 1
+    },
+    "champion": {
+        "model_name": "GradientBoosting",
+        "display_name": "Gradient Boosting",
+        "best_cv_f1": 0.4824651302945031,
+        "best_cv_accuracy": 0.8050499590232009,
+        "criteria": {
+            "model_size_mb": 1.0051727294921875,
+            "training_time_seconds": 41.54533470000024,
+            "prediction_time_ms": 1.4159140000265324,
+            "training_f1_pct": 48.55324684456633,
+            "validation_f1_pct": 48.24651302945031,
+            "f1_gap_pct": 0.3067338151160186,
+            "training_accuracy_pct": 79.86182789039815,
+            "validation_accuracy_pct": 80.50499590232009,
+            "accuracy_gap_pct": -0.6431680119219436
+        },
+        "explanation": "Gradient Boosting selected: passed F1 gap rule (< 5.0%); 2 finalist(s) within 1.0 pp of best validation F1 (48.84%); lowest weighted size/train-time/predict-time cost."
+    },
+    "champion_model_path": "models/model.pkl",
+    "selection_policy": {
+        "primary_metric": "f1",
+        "max_score_gap_pct (strictly below)": 5.0,
+        "score_tolerance_pct": 1.0,
+        "weights": {
+            "model_size_mb": 0.4,
+            "training_time_seconds": 0.3,
+            "prediction_time_ms": 0.3
+        },
+        "fallback_used": false,
+        "finalist_ranking": [
+            "GradientBoosting",
+            "RandomForest"
+        ],
+        "selection_data": "training data only (CV validation); test set untouched"
+    }
+}
