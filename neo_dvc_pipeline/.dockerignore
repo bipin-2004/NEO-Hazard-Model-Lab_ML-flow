@@ -1,0 +1,38 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# DVC intermediates, MLflow artifacts, and training source files
+data/ingested/
+data/processed/
+data/incoming/
+.dvc/
+.dvcignore
+mlruns/
+mlflow.db
+src/
+reports/.gitignore
+
+# Keep only the champion model in the Docker build context
+models/*
+!models/model.pkl
+
+# Git, CI, docs, and training-only configs
+.git/
+.gitignore
+.github/
+dvc.yaml
+dvc.lock
+params.yaml
+requirements-dvc.txt
+README.md
+Dockerfile
+.dockerignore
+.DS_Store
